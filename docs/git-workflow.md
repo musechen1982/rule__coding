@@ -107,7 +107,7 @@ no mandatory body, no footer templates, no scope taxonomy.
 - Commit messages MUST NOT contain `Co-Authored-By`, an AI
   signature, or any agent-attribution trailer (`Agent:`, `Task:`,
   "Generated with …", etc.). No exceptions.
-- Provenance lives outside commit messages: task records, the
+- Provenance lives outside commit messages: task records
   and work reports carry who did what and why.
   A commit message describes the change, nothing else.
 
