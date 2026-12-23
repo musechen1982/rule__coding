@@ -52,7 +52,7 @@ For a new repository:
 3. Leave the GitHub default branch as `main`. No `develop`.
 4. Add a `.gitignore` covering generated intermediates (see
    What belongs in version control) before the first real commit.
-5. Every project has git before work is dispatched to it.
+5. Every project has git before work starts on it.
 
 Existing repositories are not rewritten to match this document:
 stop creating `develop`, merge and delete it where it exists, and
@@ -93,8 +93,8 @@ set the default branch back to `main`.
 - Body only when the subject cannot carry the why: explain why,
   not what — the diff shows what. Wrap at ~72 characters.
 - Breaking change: `feat!:` (or `BREAKING CHANGE:` in the body,
-  uppercase). Rare in these projects; mark it when it happens.
-- Release commits carry the version number (existing rule), e.g.
+  uppercase). Mark it when it happens.
+- Release commits carry the version number, e.g.
   `chore(release): v1.2.1`, and get the matching local tag.
 
 This is deliberately light: the type prefix and one-intent rule are
@@ -108,7 +108,7 @@ no mandatory body, no footer templates, no scope taxonomy.
   signature, or any agent-attribution trailer (`Agent:`, `Task:`,
   "Generated with …", etc.). No exceptions.
 - Provenance lives outside commit messages: task records, the
-  orchestration log, and work reports carry who did what and why.
+  and work reports carry who did what and why.
   A commit message describes the change, nothing else.
 
 ## Merge policy (one policy, by size)

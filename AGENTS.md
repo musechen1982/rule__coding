@@ -194,7 +194,9 @@ Full version: `docs/git-workflow.md`.
 - One agent or person, one worktree, own branch only. Never commit,
   rebase, or force-push someone else's branch.
 - One commit = one intent. Light Conventional Commits
-  (`feat:`, `fix:`, `docs:`, `refactor:`, `test:`, `chore:` …),
+  (`feat:`, `fix:`, `docs:`, `refactor:`, `perf:`, `test:`, `build:`,
+  `ci:`, `chore:`, `revert:`, `style:` — same set as
+  `docs/git-workflow.md`),
   imperative subject, body only when the why needs it. No AI
   signature or attribution trailer in commit messages; provenance
   belongs in task records and reports, not in history.
@@ -206,6 +208,8 @@ Full version: `docs/git-workflow.md`.
   your own branch, only with `--force-with-lease
   --force-if-includes`, naming remote and branch. Never force-push
   `main`.
+- Push and merge happen as one batch the human approves; commits
+  on your own branch need no approval.
 - Tags mark releases only (`vX.Y.Z`). Release packages are rebuilt
   from tagged source plus the packaging script, not kept as files.
 - Generated intermediates are gitignored; source assets (including
